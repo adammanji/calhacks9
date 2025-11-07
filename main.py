@@ -32,7 +32,7 @@ import time
 
 import cohere
 
-co = cohere.Client('eDxAAFeRgmyqM2FkPzHYxa7aPnBZYD8MLIqda803')
+co = cohere.Client('[REDACTED_BY_KEYGUARDIAN]')
 # command_type_model = "2111452f-f3a2-4b6b-b680-db2366a7714f-ft" [old]
 # command_type_model = "2560b143-5a32-4ce0-959e-a347815866b2-ft" [old ish]
 command_type_model = "b24a025e-70ed-4c4a-9bd0-bd185ea4625a-ft"
